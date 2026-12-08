@@ -1,6 +1,6 @@
-# ISR: Intentional Software Representation
+# ISR: Intentional System Representation
 
-ISR captures the **intention** behind a software system — the "why", not the "how". It enables LLMs to act as reasoned co-architects across sessions.
+ISR captures the **intention** behind a system — a piece of software, a product, or an organization of humans and agents — the "why", not the "how". It enables LLMs to act as reasoned co-architects across sessions.
 
 ## The Problem
 
@@ -8,6 +8,7 @@ ISR captures the **intention** behind a software system — the "why", not the "
 - Design intent gets diluted over time
 - Code shows *what* is done, not *why*
 - Architectural drift goes undetected
+- Agents working unattended block on questions, or decide in the user's place
 
 ## The Solution
 
@@ -38,7 +39,10 @@ isr/
 │       ├── update.md
 │       ├── bootstrap.md
 │       ├── drift-check.md
-│       └── clarify.md
+│       ├── clarify.md
+│       ├── triage.md
+│       ├── escalate.md
+│       └── challenge.md
 └── .isr/               # ISR of this project (meta example)
 ```
 
@@ -85,6 +89,9 @@ Most nodes also include `Serves`, `Enables`, and `Principles` sections. Some typ
 - **Invariant** — rules that must hold (Statement, Applies to, Verified by)
 - **Workflow** — action sequences (Trigger, Steps, Involves)
 - **Decision** — architectural choices (Context, Decision, Consequences, Status)
+- **Goal** — outcomes being pursued (Outcome, Horizon, Success criteria, Status)
+- **Hypothesis** — unverified bets (Statement, Evidence, Invalidated if, Review by)
+- **Role** — human or agent actors with a bounded mandate (Trigger, Authority, Deliverable)
 
 ## Key Principles
 
@@ -94,7 +101,7 @@ Most nodes also include `Serves`, `Enables`, and `Principles` sections. Some typ
 - **Concise and non-redundant** — no narrative documentation
 - **Living document** — evolves with the project
 - **Prevention over detection** — validate before acting
-- **User arbitration** — never make implicit decisions
+- **User arbitration** — never make implicit decisions; when the user is absent, queue the decision and move on
 - **English canonical content** — for optimal LLM performance
 
 ## LLM Workflow Summary
@@ -107,10 +114,13 @@ Most nodes also include `Serves`, `Enables`, and `Principles` sections. Some typ
 
 2. Match the situation to a protocol:
    - Empty ISR?          → protocols/bootstrap.md
-   - About to code?      → protocols/consult.md
+   - New input?          → protocols/triage.md
+   - About to produce?   → protocols/consult.md
    - Intent changed?     → protocols/update.md
    - Task finishing?     → protocols/drift-check.md
    - Ambiguous intent?   → protocols/clarify.md
+   - User absent?        → protocols/escalate.md
+   - Review time?        → protocols/challenge.md
 
 3. Follow the protocol steps
 ```

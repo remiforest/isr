@@ -32,6 +32,9 @@ The `.isr/` folder has no `root.md`, or `root.md` contains only the empty templa
 13. Document relations bidirectionally based on the code-level connections discovered in Phase 1
 14. Switch to normal mode (consult/update/clarify protocols)
 
+### Systems without a codebase
+When there is nothing to scan (a strategy, a content line, an organization), replace Phase 1 with a scoping interview: goals, actors, constraints, existing documents. Phases 2–4 apply unchanged, mapping statements instead of code. Expect Goal, Hypothesis, and Role nodes alongside Concepts.
+
 **Rule**: Never assume intent. Present mappings for correction — it's easier to say "that's wrong" than "what's missing."
 
 ## Boundaries

@@ -57,7 +57,7 @@ The rule in plain language.
 Which concepts this rule constrains.
 
 ## Verified by
-How this is checked (test reference, or "semantic").
+How this is checked — a check script or test reference. Use "semantic" only when no executable check is possible.
 ```
 
 **Workflow** — a sequence of actions:
@@ -85,6 +85,48 @@ What follows from this choice.
 
 ## Status
 Active | Superseded by [ref]
+```
+
+**Goal** — an outcome being pursued:
+```markdown
+## Outcome
+What will be true when this is achieved.
+
+## Horizon
+When this is expected, or when it will be reviewed.
+
+## Success criteria
+Observable conditions that tell the goal is met.
+
+## Status
+Active | Achieved | Dropped
+```
+
+**Hypothesis** — an unverified bet that a goal or decision rests on:
+```markdown
+## Statement
+What is assumed to be true.
+
+## Evidence
+What supports or weakens it so far.
+
+## Invalidated if
+The observation that would prove it wrong.
+
+## Review by
+Date or event at which it must be re-examined.
+```
+
+**Role** — an actor, human or agent, with a bounded mandate:
+```markdown
+## Trigger
+What makes this role act.
+
+## Authority
+What it decides, what it only prepares, what it only flags.
+
+## Deliverable
+What it hands over, and to whom.
 ```
 
 ## Boundaries
