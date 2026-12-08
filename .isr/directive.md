@@ -15,6 +15,7 @@ LLMs who need to know how to use, maintain, and enforce ISR.
 - Prevention over detection — validate before acting, not after
 - Proactive disambiguation — clarify unclear goals, concepts, or intentions before starting work
 - User arbitration — never make implicit decisions
+- Asynchronous arbitration — when the user is absent, queue the decision and continue with work that does not depend on it
 - Minimal updates — only modify what's necessary
 - Canonical language — ISR content in English for LLM performance
 

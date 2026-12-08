@@ -15,3 +15,6 @@
 | bootstrap | protocol | protocols/bootstrap.md |
 | drift-check | protocol | protocols/drift-check.md |
 | clarify | protocol | protocols/clarify.md |
+| triage | protocol | protocols/triage.md |
+| escalate | protocol | protocols/escalate.md |
+| challenge | protocol | protocols/challenge.md |

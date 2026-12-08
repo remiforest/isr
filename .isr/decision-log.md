@@ -30,6 +30,10 @@ Future sessions that need to understand why ISR is designed this way.
 | 2024-12-05 | Prevention over detection | LLM validates before acting, not audits after |
 | 2024-12-05 | Intent over implementation | ISR is not a spec or documentation, it's a reasoning framework |
 | 2026-04-19 | Decompose directive into protocols | Monolithic directive mixed all LLM behaviors; protocols allow targeted loading, independent evolution, and clear triggers. Protocols live in protocols/ subdirectory to distinguish them from concept nodes |
+| 2026-12-08 | Rename to Intentional System Representation | Scope now covers products and organizations of humans and agents, not only software; "System" fits both and keeps the acronym, the `.isr/` folder, and existing projects unchanged |
+| 2026-12-08 | Add Goal, Hypothesis, and Role node types | Non-software work needs a reference to judge alignment against (Goal), explicit bets to re-examine (Hypothesis), and bounded mandates for actors (Role) |
+| 2026-12-08 | Add triage, escalate, and challenge protocols | Agents working unattended need a way to attach inputs to intent, to queue decisions instead of blocking on the user, and to question whether the right work is being done |
+| 2026-12-08 | Domain as an index column, not a folder | Keeps the graph flat when one ISR spans several domains |
 | 2026-04-19 | Schema flexibility — common core + type-specific sections | Uniform schema forced invariants, workflows, and decisions into ill-fitting shapes. Common core (Purpose, Boundaries, Relations) keeps consistency; type-specific sections (Statement, Trigger, Context...) give each type its natural form. Index gains a Type column for triage before loading |
 
 ## Boundaries

@@ -14,14 +14,17 @@ When you discover this `.isr/` folder:
 | Situation | Protocol |
 |---|---|
 | `.isr/` is empty or `root.md` has no intent | `protocols/bootstrap.md` |
-| About to write, modify, or delete code | `protocols/consult.md` |
-| A decision changed the project's intent | `protocols/update.md` |
+| A new input arrives (idea, request, issue, message) | `protocols/triage.md` |
+| About to produce, modify, or delete a deliverable (code, text, design, outgoing message) | `protocols/consult.md` |
+| A decision changed the system's intent | `protocols/update.md` |
 | Finishing a task, about to report done | `protocols/drift-check.md` |
 | User's intent is unclear or ambiguous | `protocols/clarify.md` |
+| A decision is needed and the user is not in the session | `protocols/escalate.md` |
+| Periodic review, or about to start long-running work | `protocols/challenge.md` |
 
 ## What is ISR?
 
-ISR (Intentional Software Representation) captures the **intention** behind a software system — the "why", not the "how". It serves as a persistent semantic framework that enables LLMs to act as reasoned co-architects across sessions.
+ISR (Intentional System Representation) captures the **intention** behind a system — a piece of software, a product, or an organization of humans and agents — the "why", not the "how". It serves as a persistent semantic framework that enables LLMs to act as reasoned co-architects across sessions.
 
 ## Core Idea
 
@@ -35,6 +38,9 @@ Every node has a common core (Purpose, Boundaries, Relations) and may include op
 - **Invariant**: adds Statement, Applies to, Verified by
 - **Workflow**: adds Trigger, Steps, Involves
 - **Decision**: adds Context, Decision, Consequences, Status
+- **Goal**: adds Outcome, Horizon, Success criteria, Status
+- **Hypothesis**: adds Statement, Evidence, Invalidated if, Review by
+- **Role**: adds Trigger, Authority, Deliverable
 
 See `node.md` for the full schema of each type.
 
@@ -46,7 +52,7 @@ See `node.md` for the full schema of each type.
 - **Explicit relations** — links are declared, not implicit
 - **Prevention over detection** — validate before acting
 - **Proactive disambiguation** — clarify unclear goals, concepts, or intentions before starting work
-- **User arbitration** — never make implicit decisions
+- **User arbitration** — never make implicit decisions; when the user is absent, escalate and move on
 - **English canonical content** — for LLM performance
 
 ## Boundaries

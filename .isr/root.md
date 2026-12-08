@@ -1,15 +1,16 @@
-# ISR — Intentional Software Representation
+# ISR — Intentional System Representation
 
 ## Purpose
-Maintain a living representation of a software system's intention, enabling LLMs to act as reasoned co-architects across sessions.
+Maintain a living representation of a system's intention — software, product, or an organization of humans and agents — enabling LLMs to act as reasoned co-architects across sessions.
 
 ## Serves
-Developers who use AI-assisted development and need to preserve design intent.
+People who work with AI agents, on code or beyond, and need their intent preserved, disambiguated, and respected.
 
 ## Enables
 - Consistent AI understanding across sessions without re-explanation
 - Architectural coherence over time
 - Reasoned decision-making aligned with original intent
+- Agents that work unattended and bring back decisions, not questions
 
 ## Principles
 - Intention over implementation — capture the "why", not the "how"
@@ -22,6 +23,7 @@ Developers who use AI-assisted development and need to preserve design intent.
 ## Boundaries
 - Does: Capture intent, principles, constraints, concept relationships
 - Does NOT: Replace code, duplicate implementation details, prescribe step-by-step specs
+- Does NOT: Orchestrate or run agents — it is the reference they read, not their runtime
 
 ## Relations
 - node — the fundamental building block

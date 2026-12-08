@@ -1,12 +1,12 @@
 # Consult
 
 ## When
-Before writing, modifying, or deleting code.
+Before producing, modifying, or deleting a deliverable — code, text, design, or outgoing message.
 
 ## Steps
 1. Read `_index.md` if not already loaded this session
 2. Identify which nodes are relevant to the planned change
-3. Read those nodes + their direct relations
+3. Read those nodes + their direct relations, including any Goal they serve
 4. Check alignment:
    - Does the change respect each node's **Purpose** and **Principles**?
    - Does it stay within **Boundaries** (Does / Does NOT)?

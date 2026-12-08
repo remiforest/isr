@@ -1,7 +1,7 @@
 # Update
 
 ## When
-After a decision that changes the project's intent, scope, principles, or concept structure.
+After a user decision that changes the system's intent, scope, goals, principles, or concept structure.
 
 ## Steps
 1. Identify which nodes are affected
@@ -20,3 +20,4 @@ After a decision that changes the project's intent, scope, principles, or concep
 ## Boundaries
 - Does: Maintain ISR content and structure after decisions
 - Does NOT: Make decisions about intent (that's the user's role)
+- Does NOT: Start on an agent's own initiative — an agent proposes an update, the user decides

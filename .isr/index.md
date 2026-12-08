@@ -26,9 +26,12 @@ LLMs starting a session who need to discover the project's structure.
 | rule_x | invariant | rule_x.md |
 | checkout | workflow | checkout.md |
 | chose_postgres | decision | chose_postgres.md |
+| ship_v1 | goal | ship_v1.md |
 ```
 
-Types: `concept` (default), `invariant`, `workflow`, `decision`, `protocol`
+Types: `concept` (default), `invariant`, `workflow`, `decision`, `goal`, `hypothesis`, `role`, `protocol`
+
+When one ISR spans several domains (e.g. strategy, product, content), add a `Domain` column after `Type`. Domains are a column, never a folder — the graph stays flat.
 
 ## Boundaries
 - Does: Map concepts to files
